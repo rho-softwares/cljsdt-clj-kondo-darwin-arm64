@@ -1,0 +1,10 @@
+{
+  "name": "@cljsdt/clj-kondo-darwin-arm64",
+  "version": "2026.8.4-cljsdt.1",
+  "description": "clj-kondo v2026.08.04, the official macOS build, for cljsdt lint (macOS arm64)",
+  "private": true,
+  "os": ["darwin"],
+  "cpu": ["arm64"],
+  "files": ["clj-kondo", "LICENSE"],
+  "license": "EPL-1.0"
+}
